@@ -12,6 +12,6 @@ Adding File Validation step as a part of the Data Pipeline helps the Provider Da
 
 File to be validated(Input file) must be in .CSV format
 
-File Validation Architecture:
+# File Validation Architecture:
 
-![]((https://github.com/BconeLabs/Documentation/blob/dev/images/NeoReleaseJul19/Pipeline/FVblockflow1.png))
+![File Validation Architecture]((https://github.com/BconeLabs/Documentation/blob/dev/images/NeoReleaseJul19/Pipeline/FVblockflow1.png))
