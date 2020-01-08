@@ -1,0 +1,1 @@
+© 2019 Bristlecone, Inc. All rights reserved.
