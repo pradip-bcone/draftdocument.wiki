@@ -8,7 +8,7 @@
 
 # Data Profiling
 
-## Summary
-1. Target Users
-2. Steps for Data Profiling
-3. Data Profiling Flowchart
+1. Summary
+2. Target Users
+3. Steps for Data Profiling
+4. Data Profiling Flowchart
