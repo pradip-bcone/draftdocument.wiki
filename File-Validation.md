@@ -15,3 +15,10 @@ File to be validated(Input file) must be in .CSV format
 # File Validation Architecture:
 
 ![File Validation Architecture](https://github.com/BconeLabs/Documentation/blob/dev/images/NeoReleaseJul19/Pipeline/FVblockflow1.png)
+
+
+| LAMBDA                               | DESCRIPTION                                                             | REQUEST OBJECT             | RESPONSE OBJECT            | TEST COLUMN 1 | TEST COLUMN 2 | TEST COLUMN 3 |
+|--------------------------------------|-------------------------------------------------------------------------|----------------------------|----------------------------|---------------|---------------|---------------|
+| SYS_PIPELINE_VALIDATION              | This Lambda is used to trigger dictionary/file validation glue job      | Step function state object | Step function state object | Testing 1     | Testing 2     | Testing 3     |
+| SYS_CHECK_PIPELINE_VALIDATION_STATUS | This Lambda is used to check dictionary/file validation glue job status | Step function state object | Step function state object | Testing 1     | Testing 1     | Testing 1     |
+| TEST ROW 1                           | TEST ROW 2                                                              | TEST ROW 3                 | TEST ROW 4                 | TEST ROW 5    | TEST ROW 6    |               |
