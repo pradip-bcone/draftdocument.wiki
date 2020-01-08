@@ -9,6 +9,6 @@
 # Data Profiling
 
 1. [Summary](https://github.com/pradip-bcone/draftdocument/wiki/Summary)
-1. 1. Target Users
+1.1 Target Users
 3. Steps for Data Profiling
 4. Data Profiling Flowchart
