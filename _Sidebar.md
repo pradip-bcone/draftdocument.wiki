@@ -3,7 +3,7 @@
 ## Overview
 
 1.  [Bristlecone NEO® Platform](/BconeLabs/Documentation/wiki/Bristlecone-NEO®-Platform)
-	1. [Data Pipeline](/BconeLabs/Documentation/wiki/Data-Pipeline)
+	1. [File Validation](https://github.com/pradip-bcone/draftdocument/wiki/Draft-Data-Platform-Document)
          * [Reference Architecture : Batch Processing Pipeline](/BconeLabs/Documentation/wiki/Data-Pipeline-RefArch-Batch)
          * [Reference Architecture : Realtime Processing Pipeline](/BconeLabs/Documentation/wiki/Data-Pipeline-RefArch-Realtime)
          * [Reference Architecture : Amazon SES](https://github.com/BconeLabs/Documentation/wiki/Send-Email-for-Pipeline-using-Simple-Email-Service(SES))
