@@ -1,0 +1,1 @@
+The below flowchart explains the workflow of Data Profiling
