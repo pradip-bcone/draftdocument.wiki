@@ -9,7 +9,7 @@
 # Data Profiling
 
 1.  [Summary](https://github.com/pradip-bcone/draftdocument/wiki/Summary)<br>
-    1.1  [Target Users](https://github.com/pradip-bcone/draftdocument/wiki/Summary)
+    i.  [Target Users](https://github.com/pradip-bcone/draftdocument/wiki/Summary)
 
 2. Steps for Data Profiling
 3. Data Profiling Flowchart
